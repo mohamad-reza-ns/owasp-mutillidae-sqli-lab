@@ -29,7 +29,7 @@ This unexpected response was treated as an indication requiring further investig
 I used SQLmap to investigate the application.
 
 SQLmap identified three injection points and reported their associated vulnerability types and payloads. I personally tried each of the payloads
-myself and I was able to bypass authentication using them.
+myself and I was able to bypass authentication using only the first reported injection point. The second and third injection points returned the messages "Exception occurred" and "Account does not exist", respectively.
 
 It also successfully retrieved database information during the assessment. 
 
